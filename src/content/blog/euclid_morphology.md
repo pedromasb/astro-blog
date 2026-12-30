@@ -4,7 +4,7 @@ authors:
 journal: "A&A"
 volume: "716"
 isPaper: true
-doi: "10.48550/arXiv.2609.08962"
+doi: "10.1051/0004-6361/202662986"
 arxiv: "arXiv:2609.08962"
 
 pubDatetime: 2026-12-07T00:00:00
