@@ -1,13 +1,13 @@
 ---
 authors:
   - { name: "Mas-Buitrago", orcid: "0000-0001-8055-7949" }
-journal: "arXiv"
-volume: ""
+journal: "A&A"
+volume: "716"
 isPaper: true
 doi: "10.48550/arXiv.2609.08962"
-arxiv: "arXiv:2208.09377"
+arxiv: "arXiv:2609.08962"
 
-pubDatetime: 2026-09-19T00:00:00
+pubDatetime: 2026-12-07T00:00:00
 title: "Euclid: Quick Data Release (Q1) -- Exploring the detailed visual morphology of galaxies in clusters"
 slug: euclid-morph
 featured: true
@@ -18,22 +18,23 @@ tags:
   - Galaxy Morphology
 description: Lead author of a journal article within the Euclid Consortium
 bibtex: |
-    @ARTICLE{2026arXiv260908962M,
-       author = {{Mas-Buitrago}, P. and {Kruk}, S. and {O'Ryan}, D. and {Nardone}, M.~T. and {La Marca}, A. and {Awad}, P. and {Baes}, M. and {Fossati}, M. and {G{\'e}ron}, T. and {Ghaffari}, Z. and {Girardi}, M. and {Lintott}, C.~J. and {Sorce}, J.~G. and {Altieri}, B. and {Durret}, F. and {Pettorino}, V. and {Irureta-Goyena}, B.~Y. and {Simmons}, B. and {Reerink}, J. and {Dom{\'\i}nguez S{\'a}nchez}, H. and {Knapen}, J.~H. and {Shankar}, F. and {Duran-Camacho}, E. and {P{\'e}rez-Mart{\'\i}nez}, J.~M. and {Walmsley}, M. and {Auricchio}, N. and {Baccigalupi}, C. and {Baldi}, M. and {Bardelli}, S. and {Battaglia}, P. and {Biviano}, A. and {Bolzonella}, M. and {Bonchi}, A. and {Branchini}, E. and {Brescia}, M. and {Brinchmann}, J. and {Camera}, S. and {Ca{\~n}as-Herrera}, G. and {Capobianco}, V. and {Carbone}, C. and {Carretero}, J. and {Castellano}, M. and {Castignani}, G. and {Cavuoti}, S. and {Cimatti}, A. and {Colodro-Conde}, C. and {Congedo}, G. and {Conselice}, C.~J. and {Conversi}, L. and {Copin}, Y. and {Costille}, A. and {Courbin}, F. and {Courtois}, H.~M. and {Cropper}, M. and {Degaudenzi}, H. and {De Lucia}, G. and {Dole}, H. and {Dubath}, F. and {Dupac}, X. and {Dusini}, S. and {Ealet}, A. and {Fabricius}, M. and {Farina}, M. and {Farinelli}, R. and {Ferriol}, S. and {Fosalba}, P. and {Fotopoulou}, S. and {Frailis}, M. and {Franceschi}, E. and {Fumana}, M. and {Galeotta}, S. and {George}, K. and {Gillis}, B. and {Giocoli}, C. and {G{\'o}mez-Alvarez}, P. and {Gracia-Carpio}, J. and {Grazian}, A. and {Grupp}, F. and {Gwyn}, S. and {Holmes}, W. and {Hook}, I.~M. and {Hormuth}, F. and {Hornstrup}, A. and {Huertas-Company}, M. and {Jahnke}, K. and {Jhabvala}, M. and {Joachimi}, B. and {Kermiche}, S. and {Kiessling}, A. and {Kubik}, B. and {K{\"u}mmel}, M. and {Kunz}, M. and {Kurki-Suonio}, H. and {Le Brun}, A.~M.~C. and {Ligori}, S. and {Lilje}, P.~B. and {Lindholm}, V. and {Lloro}, I. and {Mainetti}, G. and {Mansutti}, O. and {Marggraf}, O. and {Martinelli}, M. and {Martinet}, N. and {Marulli}, F. and {Massey}, R.~J. and {Maurogordato}, S. and {Medinaceli}, E. and {Melchior}, M. and {Meneghetti}, M. and {Merlin}, E. and {Meylan}, G. and {Mora}, A. and {Moresco}, M. and {Moscardini}, L. and {Munari}, E. and {Neissner}, C. and {Niemi}, S.-M. and {Nightingale}, J.~W. and {Padilla}, C. and {Paltani}, S. and {Pasian}, F. and {Pedersen}, K. and {Percival}, W.~J. and {Pezzotta}, A. and {Pires}, S. and {Polenta}, G. and {Poncet}, M. and {Popa}, L.~A. and {Pozzetti}, L. and {Raison}, F. and {Renzi}, A. and {Rhodes}, J. and {Riccio}, G. and {Romelli}, E. and {Roncarelli}, M. and {Rusholme}, B. and {Saglia}, R. and {Sakr}, Z. and {S{\'a}nchez}, A.~G. and {Sapone}, D. and {Sartoris}, B. and {Schneider}, P. and {Schrabback}, T. and {Scodeggio}, M. and {Secroun}, A. and {Sihvola}, E. and {Simon}, P. and {Sirignano}, C. and {Sirri}, G. and {Tallada-Cresp{\'\i}}, P. and {Taylor}, A.~N. and {Teplitz}, H.~I. and {Tereno}, I. and {Tessore}, N. and {Toft}, S. and {Toledo-Moreo}, R. and {Torradeflot}, F. and {Tutusaus}, I. and {Valiviita}, J. and {Vassallo}, T. and {Verdoes Kleijn}, G. and {Veropalumbo}, A. and {Wang}, Y. and {Weller}, J. and {Zacchei}, A. and {Zamorani}, G. and {Zerbi}, F.~M. and {Zucca}, E. and {Macias-Perez}, J. and {Sereno}, M.},
-        title = "{Euclid: Quick Data Release (Q1) -- Exploring the detailed visual morphology of galaxies in clusters}",
-      journal = {arXiv e-prints},
-     keywords = {Astrophysics of Galaxies},
-         year = 2026,
-        month = sep,
-          eid = {arXiv:2609.08962},
-        pages = {arXiv:2609.08962},
-          doi = {10.48550/arXiv.2609.08962},
+    @ARTICLE{2026A&A...716A..68M,
+           author = {{Mas-Buitrago}, P. and {Kruk}, S. and {O'Ryan}, D. and {Nardone}, M.~T. and {La Marca}, A. and {Awad}, P. and {Baes}, M. and {Fossati}, M. and {G{\'e}ron}, T. and {Ghaffari}, Z. and et al.},
+            title = "{Euclid: Quick Data Release (Q1): Exploring the detailed visual morphology of galaxies in clusters}",
+          journal = {\aap},
+         keywords = {galaxies: clusters: general, galaxies: evolution, galaxies: structure, Astrophysics of Galaxies},
+             year = 2026,
+            month = dec,
+           volume = {716},
+              eid = {A68},
+            pages = {A68},
+              doi = {10.1051/0004-6361/202662986},
     archivePrefix = {arXiv},
-        eprint = {2609.08962},
-    primaryClass = {astro-ph.GA},
-        adsurl = {https://ui.adsabs.harvard.edu/abs/2026arXiv260908962M},
-        adsnote = {Provided by the SAO/NASA Astrophysics Data System}
-        }
+           eprint = {2609.08962},
+     primaryClass = {astro-ph.GA},
+           adsurl = {https://scixplorer.org/abs/2026A&A...716A..68M},
+          adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+    }
 ---
 
 Using the first data release of ESA's Euclid mission and the Zoobot deep learning model, we studied how the dense environments of galaxy clusters shape the morphology of their galaxies. Across 71 clusters at 0.2 ≤ z ≤ 0.5, we find that galaxies lose their disc structure progressively towards the densest regions and the cluster core, where environmental processes act most efficiently, and we find tentative evidence that bars become more common in denser environments, especially in massive galaxies.
